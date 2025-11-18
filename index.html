@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors DApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Камень-Ножницы-Бумага (DApp)</h1>
+
+        <div class="info-card">
+            <h2>Статус кошелька</h2>
+            <p>Адрес: <span id="account-address">Не подключено</span></p>
+            <button id="connect-wallet-btn">Подключить MetaMask</button>
+            <p class="small-text">Взнос за игру: 0.0001 BNB/ETH</p>
+        </div>
+
+        <div id="game-controls" style="display:none;">
+            <h2>Сделайте ваш выбор:</h2>
+            <div class="choice-buttons">
+                <button class="choice-btn" data-choice="1">🪨 Камень</button>
+                <button class="choice-btn" data-choice="2">📄 Бумага</button>
+                <button class="choice-btn" data-choice="3">✂️ Ножницы</button>
+            </div>
+            <p id="transaction-status" class="status-message"></p>
+        </div>
+
+        <div class="history-card">
+            <h2>История игры (текущий игрок) [cite: 27]</h2>
+            <div id="game-history">
+                <p>Ваша последняя игра:</p>
+                <ul id="last-game-details">
+                    <li>Ваш выбор: -</li>
+                    <li>Выбор контракта: -</li>
+                    <li>Результат: -</li>
+                    <li>Ставка: -</li>
+                    <li>Время: -</li>
+                </ul>
+                <p>Статистика:</p>
+                <p>Победы: <span id="wins-count">0</span> | Поражения: <span id="losses-count">0</span></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
